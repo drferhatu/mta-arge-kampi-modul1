@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#fbfbfd" />
+<title>Ar-Ge Kampı · Modül 1 · Ar-Ge Ruhu, Araştırma Kültürü ve Problem Tanımlama</title>
+<meta name="description" content="Millî Teknoloji Atölyeleri Teknoloji Yarışmaları Ar-Ge Kampı — Modül 1 sunumu. Fırat Üniversitesi Millî Teknoloji Atölyesi, 17 Aralık 2026." />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<!-- ÜST BAR -->
+<header class="bar">
+  <div class="bar-logos">
+    <img src="assets/logos/mta.svg" alt="Millî Teknoloji Atölyeleri" />
+    <img src="assets/logos/tubitak.svg" alt="TÜBİTAK" />
+    <img class="l-firat" src="assets/logos/firat.png" alt="Fırat Üniversitesi" />
+  </div>
+  <div class="bar-title" id="barTitle">Modül 1</div>
+  <div class="bar-right">
+    <button class="bar-btn" id="btnOv" type="button" title="Genel bakış (O)" aria-label="Genel bakış">
+      <svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg>
+    </button>
+    <button class="bar-btn fs" id="btnFs" type="button" title="Tam ekran (F)" aria-label="Tam ekran">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    </button>
+    <span class="counter" id="counter">1 / 1</span>
+  </div>
+</header>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<main id="deck">
+
+<!-- 1 · KAPAK -->
+<section class="slide cover" data-section="Teknoloji Yarışmaları Ar-Ge Kampı · Modül 1" data-title="Kapak">
+  <div class="in center">
+    <div class="logo-row rv">
+      <img class="l-bak" src="assets/logos/bakanlik-hamle.png" alt="T.C. Sanayi ve Teknoloji Bakanlığı · Millî Teknoloji Hamlesi" />
+      <span class="sep"></span>
+      <img class="l-tub" src="assets/logos/tubitak.svg" alt="TÜBİTAK" />
+      <span class="sep"></span>
+      <img src="assets/logos/firat.png" alt="Fırat Üniversitesi" />
+      <span class="sep"></span>
+      <img src="assets/logos/mta.svg" alt="Millî Teknoloji Atölyeleri" />
+    </div>
+    <p class="eyebrow rv d1">Teknoloji Yarışmaları Ar-Ge Kampı · Modül 1</p>
+    <h1 class="rv d2">Ar-Ge Ruhu, Araştırma Kültürü ve <span class="g">Problem Tanımlama</span></h1>
+    <div class="meta rv d3">
+      <div><span>Tarih</span><b>17 Aralık 2026 Perşembe · 17.00–20.00</b></div>
+      <div><span>Yer</span><b>Fırat Üniversitesi Millî Teknoloji Atölyesi</b></div>
+      <div><span>Eğitmen</span><b>Doç. Dr. Ferhat Uçar</b></div>
+    </div>
+    <p class="hint rv d4"><kbd>→</kbd> ileri &nbsp;·&nbsp; <kbd>←</kbd> geri &nbsp;·&nbsp; <kbd>F</kbd> tam ekran &nbsp;·&nbsp; <kbd>O</kbd> genel bakış</p>
+  </div>
+</section>
+
+<!-- 2 · KAMP YOL HARİTASI -->
+<section class="slide alt" data-section="Giriş" data-title="Kampın yol haritası">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Kampın yol haritası</p>
+      <h2 class="rv d1">Üç hafta eğitim, iki gün kapanış kampı.<br/><span class="m">Bugün ilk adımdayız.</span></h2>
+    </div>
+    <div class="road">
+      <div class="card now rv d2">
+        <span class="now-pin">Buradayız</span>
+        <span class="k">1. hafta</span>
+        <h3>Problem ve araştırma</h3>
+        <p>Ar-Ge kültürü, problem tanımlama, fikir geliştirme, kaynak araştırması, akademik etik ve takım yapısı.</p>
+      </div>
+      <div class="card rv d3">
+        <span class="k">2. hafta</span>
+        <h3>Tasarım ve prototip</h3>
+        <p>Proje planlama, alternatif çözümler, tasarım, prototipleme, test ve teknik raporlama.</p>
+      </div>
+      <div class="card rv d4">
+        <span class="k">3. hafta</span>
+        <h3>Sunum ve girişimcilik</h3>
+        <p>Etkili proje sunumu, iş modeli, fikrî mülkiyet, destek programları ve yarışma yol haritası.</p>
+      </div>
+      <div class="card rv d5">
+        <span class="k">Kapanış kampı · 2 gün</span>
+        <h3>Mini yarışma</h3>
+        <p>Hızlı prototipleme, mentör geri bildirimi, jüri simülasyonu ve jüri önünde sunum.</p>
+      </div>
+    </div>
+    <p class="rule rv d6">Bugün ürettiğiniz çıktılar, <b>sonraki üç günün proje geliştirme çalışmalarının temeli</b> olacak.</p>
+  </div>
+</section>
+
+<!-- 3 · BUGÜNÜN AKIŞI -->
+<section class="slide" data-section="Giriş" data-title="Bugünün akışı">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Bugünün akışı</p>
+      <h2 class="rv d1">Üç saat. Az anlatım, <span class="g">çok uygulama.</span></h2>
+    </div>
+    <div class="flow rv d2">
+      <div class="seg">
+        <span class="t">17.00</span>
+        <h3>Açılış</h3>
+        <p>Atölye koordinatörü</p>
+      </div>
+      <div class="seg main">
+        <span class="t">17.15 – 18.15 · Oturum 1</span>
+        <h3>Ar-Ge Ruhu, Problem ve Fikir</h3>
+        <p>Kavramlar, ekosistem, problem tanımı, fikir üretme. Ardından Problem Keşif Atölyesi.</p>
+        <div class="bars"><span class="talk" style="flex:20">20 dk anlatım</span><span class="work" style="flex:40">40 dk atölye</span></div>
+      </div>
+      <div class="seg">
+        <span class="t">18.15</span>
+        <h3>Ara</h3>
+        <p>10 dk</p>
+      </div>
+      <div class="seg main b">
+        <span class="t">18.25 – 19.45 · Oturum 2</span>
+        <h3>Araştırma Nasıl Yapılır? Literatür ve Etik</h3>
+        <p>Kaynak güvenilirliği, veri tabanları, tarama, özet, atıf ve etik. Ardından takım uygulaması.</p>
+        <div class="bars"><span class="talk" style="flex:30">30 dk anlatım</span><span class="work" style="flex:50">50 dk uygulama</span></div>
+      </div>
+      <div class="seg">
+        <span class="t">19.45</span>
+        <h3>Gün sonu</h3>
+        <p>Değerlendirme</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · ÇIKTILAR -->
+<section class="slide alt" data-section="Giriş" data-title="Gün sonunda elinizde olacak 6 çıktı">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Hedef</p>
+      <h2 class="rv d1">Saat 20.00’de her takımın elinde <span class="g">altı taslak</span> olacak.</h2>
+    </div>
+    <div class="outs">
+      <div class="card rv d2"><span class="n">1</span><div><h3>Problem tanımı</h3><p>2–3 cümle</p></div></div>
+      <div class="card rv d2"><span class="n">2</span><div><h3>Problem ağacı</h3><p>Nedenler ve etkiler</p></div></div>
+      <div class="card rv d3"><span class="n">3</span><div><h3>5 Neden analizi formu</h3><p>Kök nedene iniş</p></div></div>
+      <div class="card rv d3"><span class="n">4</span><div><h3>Kaynak değerlendirme kartları</h3><p>En az 5 bilimsel kaynak</p></div></div>
+      <div class="card rv d4"><span class="n">5</span><div><h3>Literatür özeti</h3><p>150–200 kelime</p></div></div>
+      <div class="card rv d4"><span class="n">6</span><div><h3>Kaynakça</h3><p>Tek biçimde, eksiksiz</p></div></div>
+    </div>
+    <p class="rule rv d5">Mükemmel olması gerekmiyor. <b>İlk taslak</b> olması yeterli; önümüzdeki günlerde üzerine koyacağız.</p>
+  </div>
+</section>
+
+<!-- 5 · ANA FİKİR -->
+<section class="slide dark quote halo" data-section="Giriş" data-title="Önce problem, sonra çözüm">
+  <div class="in">
+    <p class="eyebrow rv">Bugünün tek cümlesi</p>
+    <h2 class="rv d1">Çözüme değil,<br/><span class="g">probleme</span> âşık ol.</h2>
+    <p class="lead rv d2">Yarışmalarda elenen projelerin çoğu kötü çözüm ürettiği için değil, <b>kimsenin yaşamadığı bir problemi</b> çözdüğü için elenir.</p>
+  </div>
+</section>
+
+<!-- 6 · OTURUM 1 AYRACI -->
+<section class="slide dark divider halo" data-section="Oturum 1 · Ar-Ge Ruhu, Problem ve Fikir" data-title="Oturum 1 · Ar-Ge Ruhu, Problem ve Fikir">
+  <div class="in">
+    <p class="no rv">Oturum 1 · 17.15 – 18.15</p>
+    <h2 class="rv d1">Ar-Ge Ruhu,<br/>Problem ve Fikir</h2>
+    <div class="chips rv d2">
+      <span class="chip">Bilim, teknoloji, Ar-Ge, inovasyon</span>
+      <span class="chip">Ar-Ge ekosistemi</span>
+      <span class="chip">Problem belirleme ve tanımlama</span>
+      <span class="chip">Fikir üretme yöntemleri</span>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · DÖRT KAVRAM -->
+<section class="slide" data-section="Oturum 1 · Ar-Ge Ruhu, Problem ve Fikir" data-title="Dört kavram: bilim, teknoloji, Ar-Ge, inovasyon">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Dört kavram</p>
+      <h2 class="rv d1">Aynı zincirin dört halkası.</h2>
+    </div>
+    <div class="chain">
+      <div class="card rv d2">
+        <span class="ask">“Neden böyle?”</span>
+        <h3>Bilim</h3>
+        <p>Doğayı ve olguları <b>anlamak</b> için yapılan sistematik sorgulama.</p>
+        <span class="out">Çıktısı: <b>bilgi</b></span>
+      </div>
+      <div class="card rv d3">
+        <span class="ask">“Nasıl yaparız?”</span>
+        <h3>Teknoloji</h3>
+        <p>Bilgiyi bir işi <b>yapabilmek</b> için araca, yönteme ve sisteme dönüştürmek.</p>
+        <span class="out">Çıktısı: <b>araç ve yöntem</b></span>
+      </div>
+      <div class="card rv d4">
+        <span class="ask">“Daha yenisi mümkün mü?”</span>
+        <h3>Ar-Ge</h3>
+        <p>Bilgi birikimini artırmak ve onu <b>yeni ürün ya da süreçlere</b> çevirmek için yürütülen yaratıcı, sistematik çalışma.</p>
+        <span class="out">Çıktısı: <b>prototip, yeni bilgi</b></span>
+      </div>
+      <div class="card accent rv d5">
+        <span class="ask" style="color:#ff6961">“Kim kullanacak?”</span>
+        <h3>İnovasyon</h3>
+        <p>Yeniliğin <b>kullanılır hâle gelmesi</b>: bir kullanıcıya, kuruma ya da topluma değer üretmesi.</p>
+        <span class="out" style="color:#a1a1a6">Çıktısı: <b style="color:#fff">değer</b></span>
+      </div>
+    </div>
+    <p class="rule rv d6">İcat laboratuvarda kalabilir. <b>İnovasyon, biri onu kullandığında başlar.</b></p>
+  </div>
+</section>
+
+<!-- 8 · AR-GE'NİN 5 ÖLÇÜTÜ -->
+<section class="slide alt" data-section="Oturum 1 · Ar-Ge Ruhu, Problem ve Fikir" data-title="Bir çalışmayı Ar-Ge yapan 5 ölçüt">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Ar-Ge ruhu</p>
+      <h2 class="rv d1">Bir çalışmayı Ar-Ge yapan <span class="g">beş ölçüt.</span></h2>
+      <p class="lead rv d2">OECD Frascati Kılavuzu’na göre bir faaliyetin Ar-Ge sayılması için beşini de taşıması gerekir.</p>
+    </div>
+    <div class="grid c5">
+      <div class="card rv d2"><span class="n">1</span><h3>Yenilik</h3><p>Daha önce bilinmeyen bir şeyi hedefler.</p></div>
+      <div class="card rv d3"><span class="n">2</span><h3>Yaratıcılık</h3><p>Özgün bir fikre ya da hipoteze dayanır.</p></div>
+      <div class="card rv d3"><span class="n">3</span><h3>Belirsizlik</h3><p>Sonucu baştan garanti değildir; başarısız olabilir.</p></div>
+      <div class="card rv d4"><span class="n">4</span><h3>Sistematiklik</h3><p>Planlıdır, kayıt altındadır, bütçesi ve takvimi vardır.</p></div>
+      <div class="card rv d4"><span class="n">5</span><h3>Aktarılabilirlik</h3><p>Sonucu başkası tekrarlayabilir ve kullanabilir.</p></div>
+    </div>
+    <div class="grid c2 rv d5" style="margin-top:1.5rem">
+      <div class="card line"><span class="k" style="color:var(--soft)">Ar-Ge değil</span><p class="q">Hazır bir kiti kılavuza bakarak kurmak.</p></div>
+      <div class="card line"><span class="k">Ar-Ge</span><p class="q">O kitin çözemediği bir durumu ölçüp yeni bir yöntem denemek ve sonucu raporlamak.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · EKOSİSTEM -->
+<section class="slide" data-section="Oturum 1 · Ar-Ge Ruhu, Problem ve Fikir" data-title="Ar-Ge ekosistemi">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Ar-Ge ekosistemi</p>
+      <h2 class="rv d1">Yalnız değilsiniz. <span class="m">Etrafınızda bir ekosistem var.</span></h2>
+    </div>
+    <div class="grid c3">
+      <div class="card rv d2"><span class="k">Bilgi ve insan</span><h3>Üniversite</h3><p>Akademisyenler, laboratuvarlar, öğrenci kulüpleri, kütüphane ve veri tabanı erişimi.</p></div>
+      <div class="card rv d2"><span class="k">Destek ve yarışma</span><h3>TÜBİTAK</h3><p>Lisans öğrencileri için 2209-A araştırma projeleri, 2242 proje yarışmaları, burslar ve atölyeler.</p></div>
+      <div class="card rv d3"><span class="k">Sahne</span><h3>TEKNOFEST</h3><p>Onlarca kategoride teknoloji yarışması; rapor, prototip ve final aşamalarıyla gerçek bir proje döngüsü.</p></div>
+      <div class="card rv d3"><span class="k">Uygulama</span><h3>Sanayi ve teknokent</h3><p>Ar-Ge merkezleri, teknoparklar, teknoloji transfer ofisleri. Gerçek problemlerin adresi.</p></div>
+      <div class="card rv d4"><span class="k">Girişim</span><h3>Destek mekanizmaları</h3><p>TÜBİTAK BiGG, KOSGEB, kalkınma ajansları. Fikri şirkete taşıyan kaynaklar.</p></div>
+      <div class="card accent rv d4"><span class="k" style="color:#ff6961">Sizin yeriniz</span><h3>Millî Teknoloji Atölyesi</h3><p>Üretim altyapısı, eğitim ve mentörlük. <b>Fikrin prototipe döndüğü yer.</b></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · PROBLEM: KÖTÜ → İYİ -->
+<section class="slide alt" data-section="Oturum 1 · Ar-Ge Ruhu, Problem ve Fikir" data-title="Geniş konudan somut probleme">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Problem belirleme</p>
+      <h2 class="rv d1">Konu, problem değildir.</h2>
+      <p class="lead rv d2">“Çevre kirliliği” bir konudur. Üzerinde çalışabilmek için onu <b>somut, ölçülebilir ve sınırları belli</b> bir probleme indirmek gerekir.</p>
+    </div>
+    <div class="cmp rv d3">
+      <div class="bad"><span class="lbl">Konu</span><p>Çevre kirliliği</p></div>
+      <div class="arrow">→</div>
+      <div class="good"><span class="lbl">Problem (örnek)</span>
+        <p><mark>Kampüs yemekhanesinde</mark> <mark>öğle servisinde</mark> oluşan plastik atıklar karışık toplandığı için <mark>geri dönüşüme ulaşmıyor</mark>; ayrıştırma oranı <mark>ölçülmüyor</mark> ve iyileştirilemiyor.</p>
+      </div>
+    </div>
+    <div class="five rv d4">
+      <div class="card"><h3>Kim?</h3><p>Sorunu kim yaşıyor?</p></div>
+      <div class="card"><h3>Nerede, ne zaman?</h3><p>Hangi ortamda, hangi koşulda?</p></div>
+      <div class="card"><h3>Ne kadar?</h3><p>Sıklığı, büyüklüğü, maliyeti ne?</p></div>
+      <div class="card"><h3>Neden önemli?</h3><p>Çözülmezse ne olur?</p></div>
+      <div class="card"><h3>Nereden biliyoruz?</h3><p>Gözlem, veri ya da kaynak var mı?</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · PROBLEM TANIMI ŞABLONU -->
+<section class="slide" data-section="Oturum 1 · Ar-Ge Ruhu, Problem ve Fikir" data-title="Problem tanımı şablonu">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Problem tanımlama</p>
+      <h2 class="rv d1">2–3 cümlelik problem tanımı.</h2>
+    </div>
+    <div class="split w64 top">
+      <div class="tpl rv d2">
+        <i>Kim</i>, <i>nerede / ne zaman</i> şu sorunu yaşıyor: <i>gözlenen durum</i>.<br/>
+        Bu durum <i>ölçülebilir etki</i> sonucunu doğuruyor.<br/>
+        Mevcut çözümler <i>eksik kalan yön</i> nedeniyle yetersiz kalıyor.
+      </div>
+      <ul class="check rv d3">
+        <li><span><b>Çözüm içermez.</b> “Uygulama”, “robot”, “yapay zekâ” kelimeleri henüz yok.</span></li>
+        <li><span><b>Ölçülebilir.</b> Bir sayı, oran ya da süre içerir.</span></li>
+        <li><span><b>Sınırlıdır.</b> Yeri, kişisi ve kapsamı bellidir.</span></li>
+        <li><span><b>Kanıta dayanır.</b> Gözlem ya da kaynak gösterilebilir.</span></li>
+        <li><span><b>Yarışmayla örtüşür.</b> İlgili kategorinin ve şartnamenin beklediği alandadır.</span></li>
+        <li class="no"><span>“X için mobil uygulama eksikliği” bir problem değil, <b>kılık değiştirmiş bir çözümdür.</b></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · FİKİR ÜRETME -->
+<section class="slide alt" data-section="Oturum 1 · Ar-Ge Ruhu, Problem ve Fikir" data-title="Fikir üretme yöntemleri">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Fikir üretme yöntemleri</p>
+      <h2 class="rv d1">Önce çoğalt, <span class="g">sonra seç.</span></h2>
+      <p class="lead rv d2">İyi fikir, çok fikrin içinden çıkar. Üretirken eleştirme; seçerken ölçüt kullan.</p>
+    </div>
+    <div class="grid c4">
+      <div class="card rv d2"><span class="k">Birlikte</span><h3>Beyin fırtınası</h3><p>Eleştiri yok, sayı önemli, başkasının fikrinin üzerine ekle. Süre tut.</p></div>
+      <div class="card rv d3"><span class="k">Sessizce</span><h3>Beyin yazımı (6-3-5)</h3><p>6 kişi, 3 fikir, 5 dakika. Kâğıt elden ele döner. Sessiz olanların fikri de masaya gelir.</p></div>
+      <div class="card rv d4"><span class="k">Soru sorarak</span><h3>“Nasıl yapabiliriz?”</h3><p>Problemi soruya çevir: “Atıkların doğru kutuya gitmesini <b>nasıl kolaylaştırabiliriz?</b>”</p></div>
+      <div class="card rv d5"><span class="k">Dönüştürerek</span><h3>SCAMPER</h3><p>Var olanı değiştir: yerine koy, birleştir, uyarla, büyüt/küçült, başka amaçla kullan, çıkar, tersine çevir.</p></div>
+    </div>
+    <p class="rule rv d6">Bugün çözüm fikri üretmiyoruz. Bu yöntemleri <b>problem bulmak</b> için kullanacağız; çözüm fikirleri önümüzdeki günlerin işi.</p>
+  </div>
+</section>
+
+<!-- 13 · ATÖLYE 1 GENEL -->
+<section class="slide dark" data-section="Atölye 1 · Problem Keşfi" data-title="Problem Keşif Atölyesi · 5 adım">
+  <div class="in">
+    <div class="work-head">
+      <div class="head">
+        <p class="eyebrow rv">Problem Keşif Atölyesi · 40 dakika</p>
+        <h2 class="rv d1">Şimdi sıra sizde.</h2>
+      </div>
+      <span class="tag grey rv d1">Takım hâlinde · kâğıt, kalem, yapışkan not</span>
+    </div>
+    <div class="steps grid c5">
+      <div class="step rv d2"><span class="n">1</span><h3>Bireysel problem listesi</h3><p>Herkes tek başına, sessizce.</p>
+        <button class="tbtn" type="button" data-timer="5" data-label="1 · Bireysel problem listesi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>5 dk</button></div>
+      <div class="step rv d3"><span class="n">2</span><h3>Problem kartı</h3><p>En güçlü problemini karta dök.</p>
+        <button class="tbtn" type="button" data-timer="8" data-label="2 · Problem kartı"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>8 dk</button></div>
+      <div class="step rv d4"><span class="n">3</span><h3>Takımda problem seçimi</h3><p>Kartları anlat, puanla, birini seç.</p>
+        <button class="tbtn" type="button" data-timer="7" data-label="3 · Takımda problem seçimi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>7 dk</button></div>
+      <div class="step rv d5"><span class="n">4</span><h3>Problem ağacı</h3><p>Nedenleri ve etkileri çıkar.</p>
+        <button class="tbtn" type="button" data-timer="10" data-label="4 · Problem ağacı"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>10 dk</button></div>
+      <div class="step rv d6"><span class="n">5</span><h3>5 Neden analizi</h3><p>Kök nedene in, tanımı yaz.</p>
+        <button class="tbtn" type="button" data-timer="10" data-label="5 · 5 Neden analizi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>10 dk</button></div>
+    </div>
+    <div class="warn rv d6">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18.2v.1"/></svg>
+      <span>Atölyenin tek kuralı: <b>40 dakika boyunca çözüm konuşmak yok.</b> Biri “şöyle bir cihaz yapsak” derse, takım “önce problem” diye hatırlatır.</span>
+    </div>
+  </div>
+</section>
+
+<!-- 14 · ADIM 1 -->
+<section class="slide" data-section="Atölye 1 · Problem Keşfi" data-title="Adım 1 · Bireysel problem listesi">
+  <div class="in">
+    <div class="work-head">
+      <div class="head">
+        <p class="eyebrow rv">Adım 1 / 5 · Bireysel</p>
+        <h2 class="rv d1">Bireysel problem listesi.</h2>
+        <p class="lead rv d2">Tek başına, konuşmadan. <b>En az 5 problem</b>, her yapışkan nota bir tane.</p>
+      </div>
+      <button class="tbtn lg rv d2" type="button" data-timer="5" data-label="1 · Bireysel problem listesi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>5 dk başlat</button>
+    </div>
+    <div class="grid c4">
+      <div class="card rv d3"><span class="k">Nereden bulurum?</span><h3>Kendi günün</h3><p>Bugün seni ne yavaşlattı, ne sinirlendirdi, neyi iki kez yapmak zorunda kaldın?</p></div>
+      <div class="card rv d3"><span class="k">Nereden bulurum?</span><h3>Çevren</h3><p>Ailen, mahallen, kampüsün, şehrin. Kimin işi gereğinden zor?</p></div>
+      <div class="card rv d4"><span class="k">Nereden bulurum?</span><h3>Bölümün</h3><p>Laboratuvarda, stajda, derste gördüğün verimsizlik, israf ya da risk.</p></div>
+      <div class="card rv d4"><span class="k">Nereden bulurum?</span><h3>Yarışma alanları</h3><p>İlgilendiğin yarışma kategorisinin şartnamesinde tarif edilen ihtiyaçlar.</p></div>
+    </div>
+    <p class="rule rv d5">Cümleyi şöyle kur: <b>“… , … yaparken … sorununu yaşıyor.”</b> İçinde çözüm geçiyorsa notu yeniden yaz.</p>
+  </div>
+</section>
+
+<!-- 15 · ADIM 2 -->
+<section class="slide alt" data-section="Atölye 1 · Problem Keşfi" data-title="Adım 2 · Problem kartı">
+  <div class="in">
+    <div class="split w46">
+      <div>
+        <p class="eyebrow rv">Adım 2 / 5 · Bireysel</p>
+        <h2 class="rv d1">Problem kartı.</h2>
+        <p class="lead rv d2">Listenden <b>en güçlü bulduğun tek problemi</b> seç ve kartı doldur. Bilmediğin satırı boş bırakma; “bilmiyorum, şöyle öğrenirim” yaz.</p>
+        <p style="margin-top:2rem" class="rv d3"><button class="tbtn lg" type="button" data-timer="8" data-label="2 · Problem kartı"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>8 dk başlat</button></p>
+      </div>
+      <div class="form rv d3">
+        <div class="ft"><span>PROBLEM KARTI</span><span>Ad Soyad · Takım</span></div>
+        <div class="row"><label>Problem (tek cümle, çözümsüz)</label><div class="ex">Yemekhanede plastik atıklar geri dönüşüme ulaşmıyor.</div></div>
+        <div class="row"><label>Kim yaşıyor?</label><div class="ex">Öğrenciler, temizlik personeli, idare.</div></div>
+        <div class="row"><label>Nerede, ne zaman?</label><div class="ex">Merkez yemekhane, öğle servisi.</div></div>
+        <div class="row"><label>Ne sıklıkla, ne kadar?</label><div class="ex">Her gün. Miktarı bilmiyorum; bir öğün sayarak ölçerim.</div></div>
+        <div class="row"><label>Şu an nasıl idare ediliyor?</label><div class="ex">Renkli kutular var ama içleri karışık.</div></div>
+        <div class="row"><label>Kanıtım / gözlemim</label><div class="ex">Üç gün üst üste kutuların içine baktım.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 16 · ADIM 3 -->
+<section class="slide" data-section="Atölye 1 · Problem Keşfi" data-title="Adım 3 · Takımda problem seçimi">
+  <div class="in">
+    <div class="split w46">
+      <div>
+        <p class="eyebrow rv">Adım 3 / 5 · Takım</p>
+        <h2 class="rv d1">Takımda problem seçimi.</h2>
+        <ul class="bul rv d2" style="margin-top:1.75rem">
+          <li>Herkes kartını <b>1 dakikada</b> anlatır. Soru sorulur, eleştirilmez.</li>
+          <li>Her problem beş ölçütte <b>1–5 arası</b> puanlanır.</li>
+          <li>En yüksek toplam, takımın problemi olur. Eşitlikte en çok <b>merak ettiğinizi</b> seçin.</li>
+          <li>Benzer kartları birleştirebilirsiniz.</li>
+        </ul>
+        <p style="margin-top:2rem" class="rv d3"><button class="tbtn lg" type="button" data-timer="7" data-label="3 · Takımda problem seçimi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>7 dk başlat</button></p>
+      </div>
+      <table class="score rv d3">
+        <thead><tr><th>Ölçüt (1–5)</th><th>Problem A</th><th>Problem B</th><th>Problem C</th></tr></thead>
+        <tbody>
+          <tr><td>Önem: kaç kişiyi, ne kadar etkiliyor?</td><td class="s">4</td><td class="s">3</td><td class="s">5</td></tr>
+          <tr><td>Ölçülebilirlik: sayıya dökülebilir mi?</td><td class="s">5</td><td class="s">2</td><td class="s">3</td></tr>
+          <tr><td>Yapılabilirlik: üç haftada prototip çıkar mı?</td><td class="s">4</td><td class="s">4</td><td class="s">1</td></tr>
+          <tr><td>Takım: ilgimiz ve yetkinliğimiz var mı?</td><td class="s">4</td><td class="s">5</td><td class="s">3</td></tr>
+          <tr><td>Yarışma uyumu: bir kategoriye oturuyor mu?</td><td class="s">4</td><td class="s">3</td><td class="s">4</td></tr>
+          <tr class="tot"><td>Toplam</td><td class="win">21</td><td>17</td><td>16</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 17 · ADIM 4 -->
+<section class="slide alt" data-section="Atölye 1 · Problem Keşfi" data-title="Adım 4 · Problem ağacı">
+  <div class="in">
+    <div class="split w46">
+      <div>
+        <p class="eyebrow rv">Adım 4 / 5 · Takım</p>
+        <h2 class="rv d1">Problem ağacı.</h2>
+        <ul class="bul rv d2" style="margin-top:1.75rem">
+          <li><b>Gövde:</b> seçtiğiniz ana problem.</li>
+          <li><b>Kökler:</b> bu problem neden var? Her kökün altına “onun nedeni ne?” diye inin.</li>
+          <li><b>Dallar:</b> çözülmezse ne oluyor? Kime, neye mal oluyor?</li>
+          <li>Büyük kâğıda çizin, yapışkan notlarla doldurun.</li>
+        </ul>
+        <p class="rule rv d3">Çözüm ağaçta yer almaz. Sadece <b>nedenler ve etkiler.</b></p>
+        <p style="margin-top:1.75rem" class="rv d3"><button class="tbtn lg" type="button" data-timer="10" data-label="4 · Problem ağacı"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>10 dk başlat</button></p>
+      </div>
+      <div class="tree rv d3">
+        <svg viewBox="0 0 1000 640" role="img" aria-label="Problem ağacı örneği: üstte etkiler, ortada ana problem, altta nedenler">
+          <g fill="none" stroke="#c7c7cc" stroke-width="4" stroke-linecap="round">
+            <path d="M500 270 C500 210 170 220 170 150"/><path d="M500 270 L500 150"/><path d="M500 270 C500 210 830 220 830 150"/>
+            <path d="M500 370 C500 430 170 420 170 490"/><path d="M500 370 L500 490"/><path d="M500 370 C500 430 830 420 830 490"/>
+          </g>
+          <text x="20" y="34" font-size="22" font-weight="600" fill="#86868b">DALLAR · ETKİLER</text>
+          <g font-size="22" font-weight="600" fill="#1d1d1f" text-anchor="middle">
+            <rect x="20" y="52" width="300" height="100" rx="22" fill="#fff" stroke="#e8e8ed" stroke-width="2"/>
+            <text x="170" y="94">Geri kazanılabilir</text><text x="170" y="124">malzeme çöpe gidiyor</text>
+            <rect x="350" y="52" width="300" height="100" rx="22" fill="#fff" stroke="#e8e8ed" stroke-width="2"/>
+            <text x="500" y="94">Bertaraf maliyeti</text><text x="500" y="124">artıyor</text>
+            <rect x="680" y="52" width="300" height="100" rx="22" fill="#fff" stroke="#e8e8ed" stroke-width="2"/>
+            <text x="830" y="94">Kampüsün çevre</text><text x="830" y="124">hedefi tutmuyor</text>
+          </g>
+          <rect x="170" y="262" width="660" height="116" rx="28" fill="#1d1d1f"/>
+          <text x="500" y="304" font-size="20" font-weight="600" fill="#ff6961" text-anchor="middle">GÖVDE · ANA PROBLEM</text>
+          <text x="500" y="346" font-size="27" font-weight="700" fill="#fff" text-anchor="middle">Plastik atıklar geri dönüşüme ulaşmıyor</text>
+          <g font-size="22" font-weight="600" fill="#1d1d1f" text-anchor="middle">
+            <rect x="20" y="488" width="300" height="100" rx="22" fill="#fdecee" stroke="#e30a17" stroke-width="2"/>
+            <text x="170" y="530">Atıklar kutulara</text><text x="170" y="560">karışık atılıyor</text>
+            <rect x="350" y="488" width="300" height="100" rx="22" fill="#fdecee" stroke="#e30a17" stroke-width="2"/>
+            <text x="500" y="530">Kutular birbirinden</text><text x="500" y="560">ayırt edilemiyor</text>
+            <rect x="680" y="488" width="300" height="100" rx="22" fill="#fdecee" stroke="#e30a17" stroke-width="2"/>
+            <text x="830" y="530">Toplama tek araçla,</text><text x="830" y="560">birlikte yapılıyor</text>
+          </g>
+          <text x="20" y="626" font-size="22" font-weight="600" fill="#86868b">KÖKLER · NEDENLER</text>
+          <text x="980" y="626" font-size="20" font-weight="500" fill="#86868b" text-anchor="end">örnek</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 18 · ADIM 5 -->
+<section class="slide" data-section="Atölye 1 · Problem Keşfi" data-title="Adım 5 · 5 Neden analizi ve problem tanımı">
+  <div class="in">
+    <div class="split w46">
+      <div>
+        <p class="eyebrow rv">Adım 5 / 5 · Takım</p>
+        <h2 class="rv d1">5 Neden analizi.</h2>
+        <ul class="bul rv d2" style="margin-top:1.75rem">
+          <li>Ağaçtaki <b>en güçlü kökü</b> seçin ve arka arkaya “Neden?” diye sorun.</li>
+          <li>Her “çünkü” bir <b>gözleme ya da veriye</b> dayanmalı; tahminse yanına “?” koyun.</li>
+          <li>5 sihirli sayı değil. Müdahale edebileceğiniz nedene inince durun.</li>
+          <li>Son 3 dakika: <b>2–3 cümlelik problem tanımınızı</b> yazın.</li>
+        </ul>
+        <p style="margin-top:2rem" class="rv d3"><button class="tbtn lg" type="button" data-timer="10" data-label="5 · 5 Neden analizi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>10 dk başlat</button></p>
+      </div>
+      <div class="whys rv d3">
+        <div class="why p0"><span>Problem</span><p>Plastik atıklar geri dönüşüme ulaşmıyor.</p></div>
+        <div class="why"><span>1. Neden?</span><p>Çünkü atıklar kutulara karışık atılıyor.</p></div>
+        <div class="why"><span>2. Neden?</span><p>Çünkü hangi atığın hangi kutuya gideceği anlaşılmıyor.</p></div>
+        <div class="why"><span>3. Neden?</span><p>Çünkü kutuların işaretleri küçük ve birbirine benziyor.</p></div>
+        <div class="why"><span>4. Neden?</span><p>Çünkü kutular kullanıcıyla hiç denenmeden seçilmiş.</p></div>
+        <div class="why root"><span>5. Kök neden</span><p>Ayrıştırma sürecinin bir sahibi ve ölçülen bir hedefi yok.</p></div>
+        <p class="small" style="text-align:right;margin-top:.3rem">örnek zincir</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 19 · ARA -->
+<section class="slide dark break halo s3" data-section="Ara" data-title="Ara · 10 dakika">
+  <div class="in center">
+    <p class="eyebrow rv">Ara · 18.15 – 18.25</p>
+    <div class="clock rv d1" data-clock="10:00">10:00</div>
+    <p class="lead rv d2">Problem tanımınız, ağacınız ve 5 Neden formunuz masada kalsın. Dönüşte onları kaynaklarla sınayacağız.</p>
+    <p style="margin-top:2.5rem" class="rv d3"><button class="tbtn lg" type="button" data-timer="10" data-label="Ara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>Arayı başlat</button></p>
+  </div>
+</section>
+
+<!-- 20 · OTURUM 2 AYRACI -->
+<section class="slide dark divider halo s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Oturum 2 · Araştırma Nasıl Yapılır? Literatür ve Etik">
+  <div class="in">
+    <p class="no rv">Oturum 2 · 18.25 – 19.45</p>
+    <h2 class="rv d1">Araştırma nasıl yapılır?<br/>Literatür ve etik</h2>
+    <div class="chips rv d2">
+      <span class="chip">Kaynak güvenilirliği</span>
+      <span class="chip">Akademik veri tabanları</span>
+      <span class="chip">Anahtar kelime ve tarama</span>
+      <span class="chip">Literatür özeti</span>
+      <span class="chip">Atıf ve kaynakça</span>
+      <span class="chip">Akademik etik</span>
+    </div>
+  </div>
+</section>
+
+<!-- 21 · NEDEN LİTERATÜR -->
+<section class="slide s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Neden literatür taraması?">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Neden araştırma?</p>
+      <h2 class="rv d1">Jürinin ilk sorusu hep aynıdır:<br/><span class="g">“Benzerlerinden farkınız ne?”</span></h2>
+    </div>
+    <div class="grid c3">
+      <div class="card rv d2"><span class="n">1</span><h3>Problem gerçek mi?</h3><p>Başkaları da bu sorunu ölçmüş mü? Büyüklüğünü gösteren veri var mı?</p></div>
+      <div class="card rv d3"><span class="n">2</span><h3>Kim, ne yapmış?</h3><p>Hangi yöntemler denenmiş, hangileri işe yaramış, hangileri yaramamış?</p></div>
+      <div class="card rv d4"><span class="n">3</span><h3>Boşluk nerede?</h3><p>Kimsenin çözmediği ya da yarım bıraktığı kısım, <b>sizin projenizin yeridir.</b></p></div>
+    </div>
+    <p class="rule rv d5">Literatür taraması tekerleği yeniden icat etmenizi önler ve raporunuzdaki <b>özgün değer</b> bölümünü yazdırır.</p>
+  </div>
+</section>
+
+<!-- 22 · KAYNAK TÜRLERİ -->
+<section class="slide alt s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Her kaynak aynı ağırlıkta değildir">
+  <div class="in">
+    <div class="split w46">
+      <div>
+        <p class="eyebrow rv">Kaynak güvenilirliği</p>
+        <h2 class="rv d1">Her kaynak aynı ağırlıkta değildir.</h2>
+        <p class="lead rv d2">Fark, <b>hakem denetiminden</b> geçip geçmediğidir: yayımlanmadan önce alanın uzmanları okumuş mu?</p>
+        <ul class="bul rv d3" style="margin-top:1.75rem">
+          <li>Haber ve blog <b>ipucu</b> verir; iddianın aslını bulup onu kaynak gösterin.</li>
+          <li>Ön baskı (preprint) hakemden geçmemiştir; öyle belirterek kullanın.</li>
+          <li>Vikipedi iyi bir başlangıç noktasıdır, kaynak değildir. Altındaki kaynakçaya inin.</li>
+        </ul>
+      </div>
+      <div class="rv d3">
+        <div class="pyr-cap"><span>↑ Daha güvenilir</span><span>hakemli · denetimli</span></div>
+        <div class="pyr">
+          <div class="l1">Hakemli dergi makalesi<small>derleme ve araştırma makaleleri</small></div>
+          <div class="l2">Hakemli konferans bildirisi<small>özellikle mühendislik ve bilişimde</small></div>
+          <div class="l3">Kitap, tez, standart, patent<small>yayınevi, üniversite ya da resmî kurum denetimi</small></div>
+          <div class="l4">Kurum raporu, resmî istatistik, ön baskı<small>kimin, nasıl ürettiğine bakılır</small></div>
+          <div class="l5">Haber, blog, sosyal medya, yapay zekâ çıktısı<small>tek başına kaynak olmaz</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 23 · 5 SORU -->
+<section class="slide s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Bir kaynağı sınamak için 5 soru">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Kaynak güvenilirliği</p>
+      <h2 class="rv d1">Bir kaynağı sınamak için <span class="g">beş soru.</span></h2>
+    </div>
+    <div class="grid c5">
+      <div class="card rv d2"><span class="k">Güncellik</span><h3>Ne zaman?</h3><p>Yayın yılı ne? Alan hızlı değişiyorsa son 5 yıla öncelik verin.</p></div>
+      <div class="card rv d2"><span class="k">İlgi</span><h3>Bize uyuyor mu?</h3><p>Bizim problemimizle, bizim koşullarımızla gerçekten ilgili mi?</p></div>
+      <div class="card rv d3"><span class="k">Yetkinlik</span><h3>Kim yazmış?</h3><p>Yazarın kurumu ve alanı ne? Dergi ya da yayıncı tanınıyor mu?</p></div>
+      <div class="card rv d3"><span class="k">Doğruluk</span><h3>Kanıtı ne?</h3><p>Yöntem ve veri açık mı? Kaynak gösteriyor mu? Hakemden geçmiş mi?</p></div>
+      <div class="card rv d4"><span class="k">Amaç</span><h3>Neden yazılmış?</h3><p>Bilgi vermek için mi, bir ürünü satmak ya da ikna etmek için mi?</p></div>
+    </div>
+    <div class="warn rv d5">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18.2v.1"/></svg>
+      <span><b>Yağmacı dergilere dikkat.</b> Para karşılığı, hakem denetimi olmadan yayın yapan dergiler var. Derginin TR Dizin, Web of Science ya da Scopus’ta taranıp taranmadığına bakın.</span>
+    </div>
+  </div>
+</section>
+
+<!-- 24 · VERİ TABANLARI -->
+<section class="slide alt s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Akademik veri tabanları">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Akademik veri tabanları</p>
+      <h2 class="rv d1">Nerede arayacağız?</h2>
+    </div>
+    <div class="db rv d2">
+      <a href="https://scholar.google.com" target="_blank" rel="noopener"><em>Başlangıç</em><b>Google Akademik</b><span>En geniş kapsam. “Alıntılanma” ve “ilgili makaleler” bağlantıları değerli.</span></a>
+      <a href="https://dergipark.org.tr" target="_blank" rel="noopener"><em>Türkçe · açık erişim</em><b>DergiPark</b><span>Türkiye’de yayımlanan akademik dergiler, tam metin.</span></a>
+      <a href="https://trdizin.gov.tr" target="_blank" rel="noopener"><em>Türkçe · seçilmiş</em><b>TR Dizin</b><span>TÜBİTAK ULAKBİM’in ölçütlerini karşılayan ulusal dergiler.</span></a>
+      <a href="https://tez.yok.gov.tr" target="_blank" rel="noopener"><em>Tezler</em><b>YÖK Ulusal Tez Merkezi</b><span>Türkiye’deki yüksek lisans ve doktora tezleri. Yerel veri için çok değerli.</span></a>
+      <a href="https://ieeexplore.ieee.org" target="_blank" rel="noopener"><em>Mühendislik</em><b>IEEE Xplore</b><span>Elektrik-elektronik, bilgisayar, robotik, haberleşme.</span></a>
+      <a href="https://www.sciencedirect.com" target="_blank" rel="noopener"><em>Çok disiplinli</em><b>ScienceDirect</b><span>Elsevier dergileri: mühendislik, malzeme, enerji, sağlık.</span></a>
+      <a href="https://www.scopus.com" target="_blank" rel="noopener"><em>Dizin</em><b>Scopus · Web of Science</b><span>Seçilmiş dergiler, atıf analizi. Derleme makale bulmak için iyi.</span></a>
+      <a href="https://patents.google.com" target="_blank" rel="noopener"><em>Patent</em><b>Google Patents · TÜRKPATENT</b><span>Fikir daha önce korunmuş mu? Ticari benzerler neler?</span></a>
+    </div>
+    <p class="rule rv d3">Ücretli veri tabanlarına <b>kampüs ağından</b> ya da kütüphanenin kampüs dışı erişim hizmetiyle girilir. Açık erişimli sürümü bulmak için makale başlığını Google Akademik’te aratıp sağdaki [PDF] bağlantısına bakın.</p>
+  </div>
+</section>
+
+<!-- 25 · ANAHTAR KELİME -->
+<section class="slide s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Anahtar kelime belirleme">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Anahtar kelime belirleme</p>
+      <h2 class="rv d1">Problemi kavramlara böl, <span class="g">kavramları sorguya çevir.</span></h2>
+    </div>
+    <div class="split top" style="gap:2.5rem">
+      <div class="rv d2">
+        <table class="kw">
+          <thead><tr><th>Kavram</th><th>Türkçe</th><th>İngilizce ve eş anlamlılar</th></tr></thead>
+          <tbody>
+            <tr><td>Nesne</td><td>plastik atık</td><td>plastic waste, packaging waste</td></tr>
+            <tr><td>İşlem</td><td>ayrıştırma</td><td>sorting, classification, segregation</td></tr>
+            <tr><td>Bağlam</td><td>yemekhane, kampüs</td><td>cafeteria, campus, university</td></tr>
+            <tr><td>Yöntem</td><td>görüntü işleme</td><td>computer vision, deep learning</td></tr>
+          </tbody>
+        </table>
+        <p class="small" style="margin-top:.8rem">Literatürün büyük kısmı İngilizce. Türkçe terimin İngilizce karşılığını bir derleme makalenin anahtar kelimelerinden doğrulayın.</p>
+      </div>
+      <div class="rv d3" style="display:grid;gap:1rem">
+        <div class="code">(<span class="st">"plastic waste"</span> <span class="op">OR</span> <span class="st">"packaging waste"</span>) <span class="op">AND</span> (sorting <span class="op">OR</span> classif<span class="op">*</span>) <span class="op">AND</span> (<span class="st">"computer vision"</span> <span class="op">OR</span> <span class="st">"deep learning"</span>)</div>
+        <div class="ops">
+          <div><code>AND</code><span>ikisi de geçsin, daraltır</span></div>
+          <div><code>OR</code><span>biri yeter, genişletir</span></div>
+          <div><code>NOT</code><span>bunu dışla</span></div>
+          <div><code>"…"</code><span>tam ifade</span></div>
+          <div><code>*</code><span>kök: classif* → classify, classification</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 26 · TARAMA STRATEJİSİ -->
+<section class="slide alt s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Literatür tarama stratejisi">
+  <div class="in">
+    <div class="split">
+      <div>
+        <p class="eyebrow rv">Literatür tarama</p>
+        <h2 class="rv d1">Hepsini okuyamazsınız. <span class="m">Okumanız da gerekmez.</span></h2>
+        <ul class="bul rv d2" style="margin-top:1.75rem">
+          <li><b>Derlemeyle başlayın.</b> Sorguya “review” ya da “survey” ekleyin; alanın haritasını tek makaleden alırsınız.</li>
+          <li><b>Kartopu yapın.</b> İyi bir makalenin kaynakçası sizi geçmişe, “alıntılayanlar” listesi bugüne götürür.</li>
+          <li><b>Filtreleyin.</b> Yıl, yayın türü, dil. Önce son 5 yıl.</li>
+          <li><b>Kaydedin.</b> Hangi sorguyu, hangi veri tabanında, hangi tarihte yaptığınızı not edin.</li>
+        </ul>
+      </div>
+      <div class="rv d3">
+        <div class="funnel">
+          <div class="f1">Başlığa bak <span>ilgisizleri ele · saniyeler</span></div>
+          <div class="f2">Özeti oku <span>amaç, yöntem, sonuç · 1 dk</span></div>
+          <div class="f3">Şekiller ve sonuç <span>ne bulmuşlar? · 3 dk</span></div>
+          <div class="f4">Tam metin <span>yalnızca işe yarayanlar</span></div>
+        </div>
+        <p class="small center" style="margin-top:1.1rem">Bugünkü hedef: bu huniden geçen <b style="color:var(--ink)">en az 5 kaynak.</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 27 · KAYNAK DEĞERLENDİRME KARTI -->
+<section class="slide s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Kaynak değerlendirme kartı">
+  <div class="in">
+    <div class="split w46">
+      <div>
+        <p class="eyebrow rv">Kaynak değerlendirme</p>
+        <h2 class="rv d1">Okuduğunu karta dök.</h2>
+        <p class="lead rv d2">Her kaynak için bir kart. Kart dolmuyorsa iki ihtimal var: kaynak <b>işe yaramıyor</b> ya da <b>yeterince okunmadı.</b></p>
+        <ul class="bul rv d3" style="margin-top:1.75rem">
+          <li>Künyeyi <b>ilk anda</b> eksiksiz yazın; sonradan aramak daha uzun sürer.</li>
+          <li>“Sınırlılık / boşluk” satırı en değerli satırdır. Projenizin gerekçesi oradan çıkar.</li>
+        </ul>
+      </div>
+      <div class="form compact rv d3">
+        <div class="ft"><span>KAYNAK DEĞERLENDİRME KARTI</span><span>No: __ / 5</span></div>
+        <div class="row"><label>Künye (yazar, yıl, başlık, dergi/konferans, DOI)</label><div>&nbsp;</div></div>
+        <div class="row"><label>Tür</label><div>Makale · Bildiri · Tez · Rapor · Patent · Diğer</div></div>
+        <div class="row"><label>Hangi problemi ele alıyor?</label><div>&nbsp;</div></div>
+        <div class="row"><label>Yöntem (ne yapmışlar, hangi veriyle?)</label><div>&nbsp;</div></div>
+        <div class="row"><label>Ana bulgu (mümkünse sayıyla)</label><div>&nbsp;</div></div>
+        <div class="row"><label>Sınırlılık / bıraktığı boşluk</label><div>&nbsp;</div></div>
+        <div class="row"><label>Bizim projemizle ilgisi</label><div>&nbsp;</div></div>
+        <div class="row"><label>Güvenilirlik (5 soru)</label><div>1 · 2 · 3 · 4 · 5</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 28 · LİTERATÜR ÖZETİ -->
+<section class="slide alt s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Literatür özeti iskeleti">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Literatür özeti hazırlama</p>
+      <h2 class="rv d1">150–200 kelime, <span class="g">dört hamle.</span></h2>
+    </div>
+    <div class="split w64 top">
+      <div class="skel rv d2">
+        <div class="row"><i>1</i><div><h3>Bağlam ve problem</h3><p>Konu neden önemli, sorun ne büyüklükte?</p></div><span class="len">1–2 cümle</span></div>
+        <div class="row"><i>2</i><div><h3>Neler yapılmış?</h3><p>Çalışmaları yaklaşımlarına göre gruplayın, ortak bulguyu söyleyin.</p></div><span class="len">3–4 cümle</span></div>
+        <div class="row"><i>3</i><div><h3>Eksik kalan ne?</h3><p>Hangi koşul, kullanıcı ya da ölçek çalışılmamış?</p></div><span class="len">1–2 cümle</span></div>
+        <div class="row"><i>4</i><div><h3>Biz nereye oturuyoruz?</h3><p>Projenin bu boşlukla ilişkisi.</p></div><span class="len">1 cümle</span></div>
+      </div>
+      <ul class="check rv d3">
+        <li><span><b>Tema tema yazın.</b> “A şunu yapmış, B bunu yapmış” diye sıralamak özet değil, listedir.</span></li>
+        <li><span><b>Her iddianın atfı olsun.</b> Cümle bir kaynağa dayanıyorsa kaynağı cümlenin sonunda gösterin.</span></li>
+        <li><span><b>Kendi cümlelerinizle.</b> Kopyala-yapıştır yok; anlamı koruyarak yeniden kurun.</span></li>
+        <li><span><b>Sayı verin.</b> “Başarılı” yerine “%92 doğruluk”.</span></li>
+        <li class="no"><span>Okumadığınız kaynağı özete koymayın.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 29 · ATIF VE KAYNAKÇA -->
+<section class="slide s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Atıf ve kaynakça">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Atıf ve kaynakça</p>
+      <h2 class="rv d1">Metinde atıf, sonda kaynakça. <span class="m">Biri varsa öteki de var.</span></h2>
+    </div>
+    <div class="grid c2">
+      <div class="cite rv d2">
+        <h3>APA 7 <span class="small">· yazar–yıl</span></h3>
+        <div class="ref">LeCun, Y., Bengio, Y., &amp; Hinton, G. (2015). Deep learning. <em>Nature, 521</em>(7553), 436–444. https://doi.org/10.1038/nature14539</div>
+        <p class="intext">Metin içinde: <code>(LeCun vd., 2015)</code></p>
+      </div>
+      <div class="cite rv d3">
+        <h3>IEEE <span class="small">· numaralı</span></h3>
+        <div class="ref">[1] Y. LeCun, Y. Bengio, and G. Hinton, “Deep learning,” <em>Nature</em>, vol. 521, no. 7553, pp. 436–444, May 2015, doi: 10.1038/nature14539.</div>
+        <p class="intext">Metin içinde: <code>[1]</code></p>
+      </div>
+    </div>
+    <div class="grid c3 rv d4" style="margin-top:1.5rem">
+      <div class="card"><h3>Tek biçim</h3><p>Yarışma şartnamesi hangisini istiyorsa o. Belirtmiyorsa birini seçin ve <b>sonuna kadar aynı</b> kalın.</p></div>
+      <div class="card"><h3>Araç kullanın</h3><p>Zotero ve Mendeley ücretsizdir. Google Akademik’teki “Alıntı yap” düğmesi hızlıdır ama <b>hatalı olabilir; kontrol edin.</b></p></div>
+      <div class="card"><h3>DOI yazın</h3><p>DOI, yayının kalıcı kimliğidir. Kaynağınıza herkesin ulaşabilmesini sağlar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 30 · AKADEMİK ETİK -->
+<section class="slide alt s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Akademik etik">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Akademik etik</p>
+      <h2 class="rv d1">Dürüstlük, projenin <span class="g">ilk teknik şartıdır.</span></h2>
+    </div>
+    <div class="grid c4">
+      <div class="card rv d2"><span class="k">İntihal</span><h3>Başkasınınkini kendininmiş gibi sunmak</h3><p>Metin, şekil, kod, fikir. Kaynak göstermeden almak, çevirip almak da buna dahil.</p></div>
+      <div class="card rv d3"><span class="k">Uydurma</span><h3>Olmayan veriyi yazmak</h3><p>Yapılmamış deneyi, alınmamış ölçümü, yapılmamış anketi rapora koymak.</p></div>
+      <div class="card rv d4"><span class="k">Çarpıtma</span><h3>Veriyi işine geldiği gibi değiştirmek</h3><p>Uymayan sonucu silmek, grafiği yanıltıcı çizmek, yöntemi farklı anlatmak.</p></div>
+      <div class="card rv d5"><span class="k">Haksız yazarlık</span><h3>Emeği yanlış paylaştırmak</h3><p>Katkısı olanı çıkarmak, olmayanı eklemek. Takım içi görev kaydı tutun.</p></div>
+    </div>
+    <p class="rule rv d6">Doğrudan alıntı, yeniden ifade ve özet: <b>üçünde de atıf şarttır.</b> Yarışma raporları benzerlik taramasından geçer; etik ihlal, projeyi teknik değerlendirmeye girmeden eler.</p>
+  </div>
+</section>
+
+<!-- 31 · YAPAY ZEKÂ VE KAYNAKLAR -->
+<section class="slide dark s2" data-section="Oturum 2 · Araştırma, Literatür ve Etik" data-title="Yapay zekâ kaynak uydurabilir">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Yapay zekâ araçları</p>
+      <h2 class="rv d1">Yapay zekâ kaynak önerir.<br/><span class="g">Bazen de uydurur.</span></h2>
+      <p class="lead rv d2">Dil modelleri gerçek gibi görünen ama <b>var olmayan</b> makale adı, yazar ve DOI üretebilir. Var olan bir makaleye, o makalenin söylemediği bir iddiayı da atfedebilir.</p>
+    </div>
+    <div class="verify">
+      <div class="card rv d3"><span class="n">1</span><h3>Var mı?</h3><p>DOI’yi <b>doi.org</b>’da açın. DOI yoksa başlığı tırnak içinde Google Akademik’te aratın.</p></div>
+      <div class="card rv d4"><span class="n">2</span><h3>Künye tutuyor mu?</h3><p>Yazarlar, dergi, yıl, cilt ve sayfa önerilenle aynı mı?</p></div>
+      <div class="card rv d5"><span class="n">3</span><h3>Gerçekten bunu mu söylüyor?</h3><p>Özeti ve ilgili bölümü <b>kendiniz</b> okuyun. İddia makalede geçiyor mu?</p></div>
+    </div>
+    <div class="warn rv d6">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18.2v.1"/></svg>
+      <span>Kural: <b>Açıp okumadığınız kaynak kaynakçaya girmez.</b> Yapay zekâyı arama ve anlama yardımcısı olarak kullanın; sorumluluk sizde kalır.</span>
+    </div>
+  </div>
+</section>
+
+<!-- 32 · UYGULAMA 2 -->
+<section class="slide dark s2" data-section="Uygulama 2 · Literatür" data-title="Takım uygulaması · 4 adım">
+  <div class="in">
+    <div class="work-head">
+      <div class="head">
+        <p class="eyebrow rv">Takım uygulaması · 50 dakika</p>
+        <h2 class="rv d1">Probleminizi literatürle sınayın.</h2>
+      </div>
+      <span class="tag grey rv d1">Takım başına en az bir bilgisayar</span>
+    </div>
+    <div class="steps grid c4">
+      <div class="step rv d2"><span class="n">1</span><h3>Anahtar kelime kümesi</h3><p>Problemi 3–4 kavrama bölün. Türkçe ve İngilizce karşılıklarını, eş anlamlılarını yazın; en az bir sorgu kurun.</p>
+        <button class="tbtn" type="button" data-timer="8" data-label="1 · Anahtar kelime kümesi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>8 dk</button></div>
+      <div class="step rv d3"><span class="n">2</span><h3>En az 5 kaynak</h3><p>İş bölümü yapın: herkes bir veri tabanında arasın. Seçtiğiniz her kaynak için bir değerlendirme kartı doldurun.</p>
+        <button class="tbtn" type="button" data-timer="20" data-label="2 · En az 5 kaynak + kartlar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>20 dk</button></div>
+      <div class="step rv d4"><span class="n">3</span><h3>Literatür özeti</h3><p>Kartlardan yola çıkarak 150–200 kelimelik özeti dört hamlede yazın. Her iddiaya atıf koyun.</p>
+        <button class="tbtn" type="button" data-timer="15" data-label="3 · Literatür özeti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>15 dk</button></div>
+      <div class="step rv d5"><span class="n">4</span><h3>Kaynakça</h3><p>Özette geçen bütün kaynakları tek biçimde listeleyin. DOI ya da bağlantıları açıp son kez doğrulayın.</p>
+        <button class="tbtn" type="button" data-timer="7" data-label="4 · Kaynakça"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2.5h6"/></svg>7 dk</button></div>
+    </div>
+    <div class="warn rv d6">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18.2v.1"/></svg>
+      <span>Okuduklarınız problem tanımınızı değiştiriyorsa <b>değiştirin.</b> Araştırmanın amacı zaten bu. Erişim sorunu yaşayan takım el kaldırsın; örnek makaleler hazır.</span>
+    </div>
+  </div>
+</section>
+
+<!-- 33 · KONTROL LİSTESİ -->
+<section class="slide alt s3" data-section="Kapanış" data-title="Çıktı kontrol listesi">
+  <div class="in">
+    <div class="head">
+      <p class="eyebrow rv">Gün sonu · kontrol listesi</p>
+      <h2 class="rv d1">Masanızda altısı da var mı?</h2>
+    </div>
+    <div class="todo rv d2">
+      <label><input type="checkbox" /><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg></span><span class="tx"><h3>Problem tanımı</h3><p>2–3 cümle, çözümsüz, ölçülebilir</p></span></label>
+      <label><input type="checkbox" /><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg></span><span class="tx"><h3>Kaynak değerlendirme kartları</h3><p>En az 5 kaynak, her biri açılıp okunmuş</p></span></label>
+      <label><input type="checkbox" /><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg></span><span class="tx"><h3>Problem ağacı</h3><p>Nedenler altta, etkiler üstte</p></span></label>
+      <label><input type="checkbox" /><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg></span><span class="tx"><h3>Literatür özeti</h3><p>150–200 kelime, her iddia atıflı</p></span></label>
+      <label><input type="checkbox" /><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg></span><span class="tx"><h3>5 Neden analizi formu</h3><p>Kök nedene inilmiş</p></span></label>
+      <label><input type="checkbox" /><span class="box"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12.5l4 4 8-9"/></svg></span><span class="tx"><h3>Kaynakça</h3><p>Tek biçim, DOI’ler doğrulanmış</p></span></label>
+    </div>
+    <p class="rule rv d3">Bu altı taslak, önümüzdeki üç günün proje geliştirme çalışmalarının temeli. Eksik kalanı <b>bir sonraki oturuma kadar</b> tamamlayın ve yanınızda getirin.</p>
+  </div>
+</section>
+
+<!-- 34 · KAPANIŞ -->
+<section class="slide dark quote halo" data-section="Kapanış" data-title="Kapanış">
+  <div class="in">
+    <p class="eyebrow rv">Kapanışta</p>
+    <h2 class="rv d1">İyi tanımlanmış bir problem,<br/><span class="g">yarı yarıya çözülmüştür.</span></h2>
+    <p class="lead rv d2">Bugün çözüm üretmediniz; çözümün <b>neye</b> üretileceğini belirlediniz. Bundan sonraki her adım bunun üzerine kurulacak.</p>
+  </div>
+</section>
+
+<!-- 35 · TEŞEKKÜR -->
+<section class="slide" data-section="Kapanış" data-title="Teşekkürler · iletişim">
+  <div class="in">
+    <div class="head center">
+      <p class="eyebrow rv">Teşekkürler</p>
+      <h2 class="big rv d1">Sorularınız?</h2>
+      <p class="lead rv d2"><b>Doç. Dr. Ferhat Uçar</b> · Fırat Üniversitesi Teknoloji Fakültesi · Yazılım Mühendisliği Bölümü</p>
+    </div>
+    <div class="connect rv d3">
+      <a href="https://www.instagram.com/dr.ferhatucar" target="_blank" rel="noopener">
+        <div class="qr"><img src="assets/qr-instagram.svg" alt="Instagram QR" /></div>
+        <div><span>Instagram</span><b>@dr.ferhatucar</b><p>Kısa notlar ve paylaşımlar</p></div>
+      </a>
+      <a href="https://youtube.com/@ferhatucar-0127" target="_blank" rel="noopener">
+        <div class="qr"><img src="assets/qr-youtube.svg" alt="YouTube QR" /></div>
+        <div><span>YouTube</span><b>@ferhatucar-0127</b><p>Ders anlatımları ve teknik içerikler</p></div>
+      </a>
+      <a href="https://www.instagram.com/dr.ferhatucar/links/" target="_blank" rel="noopener">
+        <div class="qr"><img src="assets/qr-links.svg" alt="Bağlantılar QR" /></div>
+        <div><span>Tüm bağlantılar</span><b>dr.ferhatucar/links</b><p>Dersler, projeler ve iletişim</p></div>
+      </a>
+    </div>
+    <div class="logo-foot rv d4">
+      <img src="assets/logos/bakanlik-hamle.png" alt="T.C. Sanayi ve Teknoloji Bakanlığı · Millî Teknoloji Hamlesi" />
+      <img src="assets/logos/tubitak.svg" alt="TÜBİTAK" />
+      <img src="assets/logos/firat.png" alt="Fırat Üniversitesi" />
+      <img src="assets/logos/mta.svg" alt="Millî Teknoloji Atölyeleri" />
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- SAYAÇ -->
+<div class="timer" id="timer" role="timer" aria-live="off">
+  <div class="tl">
+    <span class="lbl" id="tLbl">Sayaç</span>
+    <span class="time" id="tTime">00:00</span>
+  </div>
+  <div class="tb">
+    <button type="button" id="tPlay" title="Duraklat / sürdür" aria-label="Duraklat ya da sürdür"></button>
+    <button type="button" id="tAdd" title="1 dakika ekle">+1 dk</button>
+    <button type="button" id="tBig" title="Büyüt / küçült (T)" aria-label="Büyüt ya da küçült"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6"/></svg></button>
+    <button type="button" id="tClose" title="Kapat" aria-label="Sayacı kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+</div>
+
+<!-- GENEL BAKIŞ -->
+<div class="ov" id="ov" aria-label="Slayt genel bakışı">
+  <h2>Genel bakış</h2>
+  <p class="small">Bir slayta gitmek için tıklayın · kapatmak için <kbd>O</kbd> ya da <kbd>Esc</kbd></p>
+  <div id="ovBody"></div>
+</div>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>
