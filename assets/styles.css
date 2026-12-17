@@ -635,6 +635,28 @@ kbd{
 }
 .roles .card p.prompt b{color:var(--ink)}
 .roles .card .cbtn{margin-top:.7rem}
+.aibox{
+  display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;margin-top:1.1rem;
+  padding:.9rem 1.1rem 1rem;border-radius:1.1rem;
+  background:linear-gradient(100deg, rgba(0,113,227,.09), rgba(125,77,255,.11));
+}
+.aibox .ainote{margin:0;padding:0;background:none}
+.aibox .prompt{
+  padding:.6rem .8rem;border-radius:.7rem;background:rgba(255,255,255,.62);
+  font-size:1rem;line-height:1.36;color:var(--ink-2);
+}
+.aibox .prompt b{color:var(--ink)}
+.check li.free .aibox{margin-top:0}
+.aibox.wide{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr) auto;align-items:center;gap:1.2rem;margin-top:1.4rem}
+.dark .aibox{background:linear-gradient(100deg, rgba(64,156,255,.16), rgba(150,110,255,.2))}
+.dark .aibox .ainote{color:#c9c9d1}
+.dark .aibox .ainote b{color:#fff}
+.dark .aibox .ainote svg{color:#b39bff}
+.dark .aibox .prompt{background:rgba(255,255,255,.08);color:#c9c9d1}
+.dark .aibox .prompt b{color:#fff}
+.dark .aibox .cbtn{background:#fff;color:#000}
+.dark .aibox .cbtn.ok{background:var(--green);color:#fff}
+.cbtn.sm{margin-top:0;font-size:.9375rem;padding:.45rem .9rem .45rem .7rem}
 .cbtn{
   margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:.5rem;
   padding:.6rem 1.05rem .6rem .85rem;border-radius:999px;background:var(--ink);color:var(--bg);
@@ -716,6 +738,7 @@ kbd{
   .kw{display:block;overflow-x:auto}
   .scamper{grid-template-columns:1fr}
   .roles{grid-template-columns:1fr}
+  .aibox.wide{grid-template-columns:1fr}
   .roles .card{min-height:0}
   .ainote{font-size:1rem}
   .scamper .card{min-height:0}
