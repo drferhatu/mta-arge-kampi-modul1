@@ -581,6 +581,34 @@ kbd{
 .ov-grid i{font-style:normal;font-size:.9375rem;font-weight:700;color:var(--soft);font-variant-numeric:tabular-nums}
 .ov-grid span{font-size:1.0625rem;font-weight:600;line-height:1.25;letter-spacing:-.01em}
 
+/* ---------- PDF DÜĞMESİ ---------- */
+.btns{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}
+.step .btns{margin-top:auto}
+.step .btns .tbtn{margin-top:0}
+.pbtn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.6rem 1.05rem .6rem .85rem;border-radius:999px;
+  border:.11rem solid color-mix(in srgb, var(--ink) 28%, transparent);color:var(--ink);
+  font-size:1.125rem;font-weight:600;letter-spacing:-.005em;white-space:nowrap;
+  transition:background .15s ease,border-color .15s ease,transform .15s ease;
+}
+.pbtn:hover{background:color-mix(in srgb, var(--ink) 8%, transparent);border-color:var(--ink);transform:scale(1.03)}
+.pbtn svg{width:1.2rem;height:1.2rem;flex:none}
+.pbtn.lg{font-size:1.375rem;padding:.82rem 1.5rem .82rem 1.2rem}
+.check li.free::before{display:none}
+.check li.free{margin-top:.6rem}
+
+/* ---------- SCAMPER ---------- */
+.scamper{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem}
+.scamper .card{padding:1.4rem 1.6rem 1.5rem;gap:.3rem;position:relative;min-height:13.4rem}
+.scamper .L{
+  position:absolute;right:1.4rem;top:.7rem;font-size:4.5rem;line-height:1;font-weight:700;letter-spacing:-.04em;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+}
+.scamper .card .k{font-size:1.0625rem}
+.scamper .card h3{font-size:1.625rem;margin-bottom:.25rem}
+.scamper .card p{font-size:1.1875rem;line-height:1.36}
+
 /* ---------- GİRİŞ ANİMASYONU ---------- */
 .js .rv{opacity:0;transform:translateY(1.5rem);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .js .slide.seen .rv{opacity:1;transform:none}
@@ -651,4 +679,7 @@ kbd{
   .ov{padding:4.5rem 1.25rem 2rem}
   .ov-grid{grid-template-columns:1fr 1fr}
   .kw{display:block;overflow-x:auto}
+  .scamper{grid-template-columns:1fr}
+  .scamper .card{min-height:0}
+  .pbtn,.pbtn.lg{font-size:1rem;padding:.55rem .95rem .55rem .8rem}
 }
