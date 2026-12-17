@@ -162,6 +162,25 @@
   document.getElementById('tBig').addEventListener('click', () => T.el.classList.toggle('big'));
   document.getElementById('tClose').addEventListener('click', closeTimer);
 
+  /* ---------- komut kopyalama ---------- */
+  document.querySelectorAll('[data-copy]').forEach((b) => {
+    const lbl = b.querySelector('span');
+    b.addEventListener('click', async () => {
+      const text = b.dataset.copy;
+      let ok = false;
+      try { await navigator.clipboard.writeText(text); ok = true; } catch (_) {
+        const ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.append(ta); ta.select();
+        try { ok = document.execCommand('copy'); } catch (__) {}
+        ta.remove();
+      }
+      lbl.textContent = ok ? 'Kopyalandı' : 'Kopyalanamadı';
+      b.classList.toggle('ok', ok);
+      setTimeout(() => { lbl.textContent = 'Komutu kopyala'; b.classList.remove('ok'); }, 1800);
+    });
+  });
+
   /* ---------- klavye ---------- */
   document.addEventListener('keydown', (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;

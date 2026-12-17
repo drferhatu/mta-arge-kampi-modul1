@@ -609,6 +609,34 @@ kbd{
 .scamper .card h3{font-size:1.625rem;margin-bottom:.25rem}
 .scamper .card p{font-size:1.1875rem;line-height:1.36}
 
+/* ---------- YAPAY ZEKÂ NOTLARI ---------- */
+.ainote{
+  display:flex;gap:.7rem;align-items:flex-start;margin-top:1.25rem;
+  padding:.85rem 1.1rem;border-radius:1.1rem;
+  background:linear-gradient(100deg, rgba(0,113,227,.09), rgba(125,77,255,.11));
+  font-size:1.125rem;line-height:1.36;color:var(--ink-2);
+}
+.ainote svg{flex:none;width:1.25rem;height:1.25rem;margin-top:.12rem;color:#7d4dff}
+.ainote b{color:var(--ink)}
+.check li.free .ainote{margin-top:0}
+.aiopt{display:inline-flex;align-items:center;gap:.4rem;font-size:1rem;font-weight:600;color:#b39bff;margin-top:.1rem}
+.aiopt svg{width:1rem;height:1rem}
+.roles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem}
+.roles .card{padding:1.5rem 1.6rem 1.5rem;gap:.5rem;min-height:19.5rem}
+.roles .card .k{font-size:1rem}
+.roles .card h3{font-size:1.75rem}
+.roles .card p{font-size:1.1875rem;line-height:1.36}
+.roles .card p.not{color:var(--ink);font-weight:600;font-size:1.0625rem;display:flex;gap:.45rem;align-items:baseline}
+.roles .card p.not::before{content:"✕";color:var(--red);font-weight:700}
+.cbtn{
+  margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:.5rem;
+  padding:.6rem 1.05rem .6rem .85rem;border-radius:999px;background:var(--ink);color:var(--bg);
+  font-size:1.0625rem;font-weight:600;transition:transform .15s ease,background .2s ease;
+}
+.cbtn:hover{transform:scale(1.04)}
+.cbtn svg{width:1.15rem;height:1.15rem}
+.cbtn.ok{background:var(--green);color:#fff}
+
 /* ---------- GİRİŞ ANİMASYONU ---------- */
 .js .rv{opacity:0;transform:translateY(1.5rem);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .js .slide.seen .rv{opacity:1;transform:none}
@@ -680,6 +708,9 @@ kbd{
   .ov-grid{grid-template-columns:1fr 1fr}
   .kw{display:block;overflow-x:auto}
   .scamper{grid-template-columns:1fr}
+  .roles{grid-template-columns:1fr}
+  .roles .card{min-height:0}
+  .ainote{font-size:1rem}
   .scamper .card{min-height:0}
   .pbtn,.pbtn.lg{font-size:1rem;padding:.55rem .95rem .55rem .8rem}
 }
